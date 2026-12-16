@@ -98,5 +98,5 @@ The visualization reflects GitHub's public calendar, not a measure of technical 
 
 ## Connect
 
-[Email](mailto:adityasrivastav729@gmail.com) · [LinkedIn](https://www.linkedin.com/in/adityasrivastav1/) · [Portfolio](https://aditya-srivastav-portfolio.netlify.app/) · [AWS Community](https://community.aws/@adityads) · [LeetCode](https://leetcode.com/u/Aditya_DSAI/) · [HackerRank](https://www.hackerrank.com/profile/aditya_ds) · [GeeksforGeeks](https://www.geeksforgeeks.org/user/adityathex00q/)
+[Email](mailto:adityasrivastav729@gmail.com) · [LinkedIn](https://www.linkedin.com/in/adityasrivastav1/) · [Portfolio](https://aditya-srivastav-portfolio.netlify.app/) · [LeetCode](https://leetcode.com/u/Aditya_DSAI/)
 
