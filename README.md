@@ -2,7 +2,7 @@
 
 <img src="assets/banners/obsidian-hero.svg" alt="Aditya Srivastav — Solution Consultant. SAP and master data, applied AI, analytics and enterprise solutions." width="100%">
 
-**[LinkedIn](https://www.linkedin.com/in/adityasrivastav1/) · [Portfolio](https://aditya-srivastav-portfolio.netlify.app/) · [Research](https://doi.org/10.22214/ijraset.2026.85971) · [Repositories](https://github.com/AdityaSrivastavDS?tab=repositories)**
+**[LinkedIn](https://www.linkedin.com/in/adityasrivastav1/) · [Portfolio](https://aditya-srivastav-portfolio.netlify.app/) · [Research](https://doi.org/10.22214/ijraset.2026.85971) · [Email](mailto:adityasrivastav729@gmail.com) · [Repositories](https://github.com/AdityaSrivastavDS?tab=repositories)**
 
 </div>
 
@@ -10,7 +10,7 @@
 
 I'm a **Solution Consultant at Prospecta Software**, working at the intersection of enterprise data and business requirements. My focus is SAP master data management, data migration, quality and governance, with applied AI and analytics as complementary capabilities.
 
-My approach is to clarify the business problem, translate requirements into a technical solution, make data mappings and rules explicit, and validate outcomes with stakeholders. I hold a BCA in Data Science & AI from Babu Banarasi Das University, Lucknow.
+My approach is to clarify the business problem, translate requirements into a technical solution, make data mappings and rules explicit, and validate outcomes with stakeholders. I hold a BCA in Data Science & AI from Babu Banarasi Das University, Lucknow, and am pursuing an MBA in Business Analytics at NMIMS.
 
 <img src="assets/dividers/signal.svg" alt="" width="100%">
 
@@ -19,7 +19,7 @@ My approach is to clarify the business problem, translate requirements into a te
 <img src="assets/animations/expertise-network.svg" alt="Five connected disciplines: enterprise consulting, SAP and master data, applied AI, data and analytics, software engineering." width="100%">
 
 - **Enterprise technology & consulting:** Requirements analysis, solution design, business rules, workflows, testing and stakeholder collaboration.
-- **SAP & master data management:** SAP master data, MDO, field mapping, migration and cutover, validation, data quality and governance.
+- **SAP & master data management:** SAP master data, MDO, field mapping, migration and cutover, delta synchronization, DAXE business rules, SIT/UAT, data quality and governance.
 - **Artificial intelligence & machine learning:** Python, supervised learning, computer vision, retrieval-augmented generation, TensorFlow, Keras, scikit-learn and OpenCV.
 - **Data analytics & business intelligence:** SQL, Excel, Power BI, pandas, NumPy, data visualization, product funnels and statistical testing.
 - **Software & development:** Flask, Streamlit, React, JavaScript, TypeScript, HTML/CSS, SQLite, PostgreSQL, MySQL, MongoDB, Git, GitHub and AWS.
@@ -84,6 +84,7 @@ An independent conceptual framework for deciding when AI may identify, recommend
 
 - AWS Community Builder — AI Engineering
 - Former Microsoft Student Ambassador
+- [Professional & technical credentials](https://aditya-srivastav-portfolio.netlify.app/certifications/) — original credential documents in my public portfolio.
 
 <img src="assets/dividers/signal.svg" alt="" width="100%">
 
@@ -97,5 +98,5 @@ The visualization reflects GitHub's public calendar, not a measure of technical 
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/adityasrivastav1/) · [Portfolio](https://aditya-srivastav-portfolio.netlify.app/) · [AWS Community](https://community.aws/@adityads) · [LeetCode](https://leetcode.com/u/Aditya_DSAI/) · [HackerRank](https://www.hackerrank.com/profile/aditya_ds) · [GeeksforGeeks](https://www.geeksforgeeks.org/user/adityathex00q/)
+[Email](mailto:adityasrivastav729@gmail.com) · [LinkedIn](https://www.linkedin.com/in/adityasrivastav1/) · [Portfolio](https://aditya-srivastav-portfolio.netlify.app/) · [AWS Community](https://community.aws/@adityads) · [LeetCode](https://leetcode.com/u/Aditya_DSAI/) · [HackerRank](https://www.hackerrank.com/profile/aditya_ds) · [GeeksforGeeks](https://www.geeksforgeeks.org/user/adityathex00q/)
 
