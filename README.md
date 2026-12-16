@@ -1,67 +1,101 @@
 <div align="center">
-  <img src="assets/aditya-hero.svg" alt="Aditya Srivastav — Solutions Consultant | Data & Analytics | AI & Enterprise Data Management" width="100%">
+
+<img src="assets/banners/obsidian-hero.svg" alt="Aditya Srivastav — Solution Consultant. SAP and master data, applied AI, analytics and enterprise solutions." width="100%">
+
+**[LinkedIn](https://www.linkedin.com/in/adityasrivastav1/) · [Portfolio](https://aditya-srivastav-portfolio.netlify.app/) · [Research](https://doi.org/10.22214/ijraset.2026.85971) · [Repositories](https://github.com/AdityaSrivastavDS?tab=repositories)**
+
 </div>
 
-<p align="center">
-  <a href="https://aditya-srivastav-portfolio.netlify.app/"><img src="assets/btn-portfolio.svg" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/adityasrivastav1/"><img src="assets/btn-linkedin.svg" alt="LinkedIn"></a>
-  <a href="https://community.aws/@adityads"><img src="assets/btn-aws.svg" alt="AWS Community"></a>
-  <a href="https://leetcode.com/u/Aditya_DSAI/"><img src="assets/btn-leetcode.svg" alt="LeetCode"></a>
-  <a href="https://www.hackerrank.com/profile/aditya_ds"><img src="assets/btn-hackerrank.svg" alt="HackerRank"></a>
-</p>
+## About me
 
-<img src="assets/sec-about.svg" alt="The short version" width="100%">
+I'm a **Solution Consultant at Prospecta Software**, working at the intersection of enterprise data and business requirements. My focus is SAP master data management, data migration, quality and governance, with applied AI and analytics as complementary capabilities.
 
-<img src="assets/about-text.svg" alt="I work where enterprise data meets decisions. Solutions Consultant at Prospecta Software focused on SAP master data and enterprise data migration. BCA in Data Science and AI from Babu Banarasi Das University, Lucknow. AWS Community Builder in AI Engineering, former Microsoft ambassador, founder of Mahir Insight Institute." width="100%">
+My approach is to clarify the business problem, translate requirements into a technical solution, make data mappings and rules explicit, and validate outcomes with stakeholders. I hold a BCA in Data Science & AI from Babu Banarasi Das University, Lucknow.
 
-<img src="assets/what-i-do.svg" alt="Enterprise data management; analytics and BI; applied AI" width="100%">
+<img src="assets/dividers/signal.svg" alt="" width="100%">
 
-<img src="assets/sec-graph.svg" alt="Where I operate" width="100%">
+## Professional expertise
 
-<img src="assets/identity-graph.svg" alt="Network graph connecting Aditya to Prospecta Software, internships at HP, Morgan Stanley and Headstarter AI, AWS Community Builder, Microsoft, Mahir Insight Institute, BBD University, HackerRank and current learning" width="100%">
+<img src="assets/animations/expertise-network.svg" alt="Five connected disciplines: enterprise consulting, SAP and master data, applied AI, data and analytics, software engineering." width="100%">
 
-<img src="assets/recognition.svg" alt="AWS Community Builder (AI Engineering); Microsoft former ambassador, MVP Award 2023, nominated 2025; HackerRank 5 stars in Problem Solving, Java and Python, 3 stars in SQL" width="100%">
+- **Enterprise technology & consulting:** Requirements analysis, solution design, business rules, workflows, testing and stakeholder collaboration.
+- **SAP & master data management:** SAP master data, MDO, field mapping, migration and cutover, validation, data quality and governance.
+- **Artificial intelligence & machine learning:** Python, supervised learning, computer vision, retrieval-augmented generation, TensorFlow, Keras, scikit-learn and OpenCV.
+- **Data analytics & business intelligence:** SQL, Excel, Power BI, pandas, NumPy, data visualization, product funnels and statistical testing.
+- **Software & development:** Flask, Streamlit, React, JavaScript, TypeScript, HTML/CSS, SQLite, PostgreSQL, MySQL, MongoDB, Git, GitHub and AWS.
 
-<img src="assets/sec-approach.svg" alt="How I approach enterprise data" width="100%">
+<details>
+<summary>Additional languages, libraries and learning resources</summary>
 
-<img src="assets/data-pipeline.svg" alt="Animated flow of data through source systems, profile and cleanse, map and transform, migrate and validate, govern and analyse" width="100%">
+Java, C, C++, R, PyTorch, Matplotlib, Seaborn, Plotly, Azure and Tailwind CSS.
 
-<img src="assets/approach-steps.svg" alt="Five principles: start with the requirement, surface the mess early, make the mapping explicit, validate with the people who own the data, leave governance behind" width="100%">
+[Python guide](https://github.com/AdityaSrivastavDS/Python-Complete-Guide) · [Data science guide](https://github.com/AdityaSrivastavDS/Data-Science-Complete-Guide) · [Java guide](https://github.com/AdityaSrivastavDS/Java-Complete-Guide)
 
-<img src="assets/sec-work.svg" alt="Selected work" width="100%">
+</details>
 
-<p align="center">
-  <a href="https://github.com/AdityaSrivastavDS/PoseGuard"><img src="assets/card-poseguard.svg" alt="PoseGuard: real-time driver monitoring with a CNN, alerts, screenshots and an admin portal" width="49%"></a>
-  <a href="https://github.com/AdityaSrivastavDS/AI-Augmented-Design-Feedback-System"><img src="assets/card-design-feedback.svg" alt="AI-Augmented Design Feedback System: predictive models for efficiency, safety and performance of mechanical designs" width="49%"></a>
-  <a href="https://github.com/AdityaSrivastavDS/Cricket-Best-11-Analysis-Dashboard"><img src="assets/card-cricket.svg" alt="Cricket Best-11 Analysis Dashboard" width="49%"></a>
-  <a href="https://github.com/AdityaSrivastavDS?tab=repositories"><img src="assets/card-guides.svg" alt="Complete Guides: Java, Python and Data Science study notes" width="49%"></a>
-</p>
+<img src="assets/dividers/signal.svg" alt="" width="100%">
 
-<a href="https://github.com/AdityaSrivastavDS/PoseGuard"><img src="assets/flow-poseguard.svg" alt="PoseGuard flow: camera feed, CNN posture check, warning sound, timestamped screenshot and incident log, admin portal" width="100%"></a>
+## Featured projects
 
-<a href="https://github.com/AdityaSrivastavDS/AI-Augmented-Design-Feedback-System"><img src="assets/flow-design-feedback.svg" alt="Design Feedback flow: mechanical design, efficiency, safety and performance models, AI feedback" width="100%"></a>
+Portfolio projects and independent demonstrations, separate from confidential enterprise engagements.
 
-<img src="assets/sec-skills.svg" alt="Toolkit" width="100%">
+<a href="https://github.com/AdityaSrivastavDS/AUREVIA-Enterprise-Commerce-Decision-Intelligence-Dashboard"><img src="assets/projects/aurevia.svg" alt="AUREVIA: Fragmented marketplace data and double-counted metrics. Reconciled star schema, browser analytics and visual exploration. Stack: React · TypeScript · Python · DuckDB · Three.js" width="100%"></a>
 
-<img src="assets/skills-marquee.svg" alt="Toolkit. Enterprise data and languages: SAP master data management, enterprise data migration, requirements analysis, Python, SQL, Java, C, C++, JavaScript, R. Analytics and ML: Power BI, Excel, pandas, NumPy, Matplotlib, Seaborn, Plotly, scikit-learn, TensorFlow, Keras, PyTorch, OpenCV. Web, cloud and databases: HTML, CSS, Tailwind CSS, React, Flask, AWS, Azure, SQL Server, MySQL, PostgreSQL, MongoDB, Git, GitHub, Anaconda" width="100%">
+**[AUREVIA](https://github.com/AdityaSrivastavDS/AUREVIA-Enterprise-Commerce-Decision-Intelligence-Dashboard)** — Reconciled star schema, browser analytics and visual exploration.  
+*React · TypeScript · Python · DuckDB · Three.js*
 
-<img src="assets/learning-now.svg" alt="Learning right now: LangChain and Qdrant" width="100%">
+<a href="https://github.com/AdityaSrivastavDS/AdityaSrivastavDS-Customer-Support-RAG-AI"><img src="assets/projects/rag.svg" alt="Customer Support RAG: Unstructured support knowledge and escalation risk. Grounded retrieval, sentiment analysis and escalation signals. Stack: Python · Streamlit · Chroma · FLAN-T5" width="100%"></a>
 
-<img src="assets/sec-activity.svg" alt="Activity" width="100%">
+**[Customer Support RAG](https://github.com/AdityaSrivastavDS/AdityaSrivastavDS-Customer-Support-RAG-AI)** — Grounded retrieval, sentiment analysis and escalation signals.  
+*Python · Streamlit · Chroma · FLAN-T5*
 
-<img src="assets/contributions.svg" alt="Contribution heatmap for the last year, generated from live GitHub data" width="100%">
+<a href="https://github.com/AdityaSrivastavDS/PoseGuard"><img src="assets/projects/poseguard.svg" alt="PoseGuard: Detecting unsafe driver postures for incident review. CNN inference, audio alerts and a role-based review portal. Stack: Python · TensorFlow · Flask · OpenCV · SQLite" width="100%"></a>
 
-<img src="assets/sec-connect.svg" alt="Find me" width="100%">
+**[PoseGuard](https://github.com/AdityaSrivastavDS/PoseGuard)** — CNN inference, audio alerts and a role-based review portal.  
+*Python · TensorFlow · Flask · OpenCV · SQLite*
 
-<p align="center">
-  <a href="https://aditya-srivastav-portfolio.netlify.app/"><img src="assets/link-portfolio.svg" alt="Portfolio" width="49%"></a>
-  <a href="https://www.linkedin.com/in/adityasrivastav1/"><img src="assets/link-linkedin.svg" alt="LinkedIn" width="49%"></a>
-  <a href="https://community.aws/@adityads"><img src="assets/link-aws.svg" alt="AWS Community" width="49%"></a>
-  <a href="https://leetcode.com/u/Aditya_DSAI/"><img src="assets/link-leetcode.svg" alt="LeetCode" width="49%"></a>
-  <a href="https://www.geeksforgeeks.org/user/adityathex00q/"><img src="assets/link-gfg.svg" alt="GeeksforGeeks" width="49%"></a>
-  <a href="https://www.hackerrank.com/profile/aditya_ds"><img src="assets/link-hackerrank.svg" alt="HackerRank" width="49%"></a>
-  <a href="https://twitter.com/Aditya_DSAI"><img src="assets/link-x.svg" alt="X" width="49%"></a>
-  <a href="https://www.instagram.com/aditya_srivastav_ds/"><img src="assets/link-instagram.svg" alt="Instagram" width="49%"></a>
-</p>
+<a href="https://github.com/AdityaSrivastavDS/Ecommerce-Funnel-Analysis"><img src="assets/projects/funnel.svg" alt="Ecommerce Funnel Analysis: Identifying drop-offs across an ecommerce customer journey. Synthetic event ETL, stage conversions and A/B significance tests. Stack: Python · SQL · Power BI · statistical tests" width="100%"></a>
 
-<img src="assets/aditya-footer.svg" alt="Data informs decisions. Products evolve through insights." width="100%">
+**[Ecommerce Funnel Analysis](https://github.com/AdityaSrivastavDS/Ecommerce-Funnel-Analysis)** — Synthetic event ETL, stage conversions and A/B significance tests.  
+*Python · SQL · Power BI · statistical tests*
+
+
+### Additional selected work
+
+- **[AI-Augmented Design Feedback System](https://github.com/AdityaSrivastavDS/AI-Augmented-Design-Feedback-System)** — Python-based predictive modeling for mechanical design efficiency, safety and performance.
+- **[Telecom Customer Churn Dashboard](https://github.com/AdityaSrivastavDS/Telecom-Customer-Churn-Dashboard)** — Power BI exploration of call behavior, revenue, service interactions and churn patterns.
+- **[Cricket Best-11 Analysis Dashboard](https://github.com/AdityaSrivastavDS/Cricket-Best-11-Analysis-Dashboard)** — Analytics project using cricket performance data.
+
+[Explore all repositories](https://github.com/AdityaSrivastavDS?tab=repositories)
+
+<img src="assets/dividers/signal.svg" alt="" width="100%">
+
+## Research & professional community
+
+### AI governance for enterprise master data
+
+**[A Risk-Aware, Autonomy-Tiered Framework for AI-Assisted Master Data Quality Remediation and Governance in Enterprise Systems](https://doi.org/10.22214/ijraset.2026.85971)**
+
+*Aditya Srivastav · IJRASET, Volume 14, Issue XI, November 2026*
+
+An independent conceptual framework for deciding when AI may identify, recommend or execute master data corrections, with risk-based autonomy limits and governance controls. The framework is conceptual and has not been empirically validated.
+
+[Publisher's article](https://www.ijraset.com/research-paper/risk-aware-autonomy-tiered-framework-for-ai-assisted-master-data-quality-remediation) · [DOI](https://doi.org/10.22214/ijraset.2026.85971)
+
+- AWS Community Builder — AI Engineering
+- Former Microsoft Student Ambassador
+
+<img src="assets/dividers/signal.svg" alt="" width="100%">
+
+## GitHub activity
+
+<img src="assets/animations/activity.svg" alt="Contribution activity snapshot from the public GitHub contribution calendar; see the native GitHub calendar for current values." width="100%">
+
+The visualization reflects GitHub's public calendar, not a measure of technical proficiency. [View native activity](https://github.com/AdityaSrivastavDS#js-contribution-activity)
+
+<img src="assets/dividers/signal.svg" alt="" width="100%">
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/adityasrivastav1/) · [Portfolio](https://aditya-srivastav-portfolio.netlify.app/) · [AWS Community](https://community.aws/@adityads) · [LeetCode](https://leetcode.com/u/Aditya_DSAI/) · [HackerRank](https://www.hackerrank.com/profile/aditya_ds) · [GeeksforGeeks](https://www.geeksforgeeks.org/user/adityathex00q/)
+

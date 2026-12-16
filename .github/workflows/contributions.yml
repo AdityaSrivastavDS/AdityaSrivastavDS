@@ -1,32 +1,38 @@
-name: Update contribution heatmap
+name: Refresh public contribution calendar
 
 on:
   schedule:
-    - cron: "17 */6 * * *"
+    - cron: "23 4 * * *"
   workflow_dispatch:
   push:
     branches: [main]
     paths:
-      - ".github/scripts/contributions.py"
+      - "scripts/render_activity.py"
+      - ".github/workflows/contributions.yml"
 
 permissions:
   contents: write
 
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+
 jobs:
-  build:
+  refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - name: Build heatmap from the public contribution calendar
-        run: python .github/scripts/contributions.py "${{ github.repository_owner }}" assets/contributions.svg
-      - name: Commit if changed
+      - name: Render public calendar and validate
+        run: |
+          python3 scripts/render_activity.py "$GITHUB_REPOSITORY_OWNER" assets/animations/activity.svg
+          python3 scripts/validate_profile.py
+      - name: Commit only if the data changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/contributions.svg
-          git diff --cached --quiet || git commit -m "chore: refresh contribution heatmap"
-          git push
+          git add assets/animations/activity.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh public activity snapshot"
+            git push
+          fi
